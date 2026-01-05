@@ -1,4 +1,4 @@
-# Rate Limiter API em Go
+# Rate Limiter API em Go (l04)
 
 Este projeto é um serviço web simples construído em Go que implementa um middleware de *rate limiting* (limitador de taxa de requisições). Ele demonstra o uso de duas estratégias de cache diferentes para o controle: **Redis** e um **cache em memória**.
 
